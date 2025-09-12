@@ -1,4 +1,5 @@
 import React, { use, useEffect, useState } from 'react'
+import {hema} from '@mantine/core';
 
 
 import Service from '../utils/http'
@@ -29,15 +30,20 @@ export default function Profil() {
 
 
    return (
-       <div>
-           {
-               <Center>
-                   <Text color='red' size={"lg"} > {user?.name} </Text>
-               </Center>
-
-
-           }
-       </div>
-   )
+    <div>
+      <Center>
+        <Avatar
+          src={user?.hema}  
+          size="xl"              
+          radius="xl"            // makes it round
+        />
+      </Center>
+      <Center mt="sm">
+        <Text color="red" size="lg">
+          {user?.name}
+        </Text>
+      </Center>
+    </div>
+  );
 }
 

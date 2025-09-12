@@ -2,11 +2,11 @@ import './App.css'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Home from './Pages/Home/Home';
 import LoginPage from './Pages/LoginPage/LoginPage';
-       <Route path='/profile' element={<Profile/>}/>
+       
 import './index.css';
 import PrivateRoute from './Components/PrivateRoute/PrivateRoute';
 import { HeaderMegaMenu } from './Components/Navbar/HeaderMegaMenu';
-
+import Profile from './Pages/Profile'
 
 function App() {
   return (
@@ -15,6 +15,7 @@ function App() {
         <Routes>
             <Route path='/' element={<Home/>}/>
             <Route path='/login' element={<LoginPage/>} />
+            <Route path='/profile' element={<Profile/>}/>
             <Route element={<PrivateRoute/>}>
 
             </Route>
