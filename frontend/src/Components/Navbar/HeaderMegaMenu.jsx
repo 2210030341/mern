@@ -17,10 +17,12 @@ import {
   removeUser,
 } from '../../redux/slices/User';
 import classes from './HeaderMegaMenu.module.css';
+import UrlShortener from '../../Pages/UrlShortener';
 
 const navLinks = [
   { to: '/', label: 'Home' },
   { to: '/profile', label: 'Profile' },
+  { to: '/url/shortener', label: 'URL Shortener' },
 ];
 
 export function HeaderMegaMenu() {
@@ -33,7 +35,7 @@ export function HeaderMegaMenu() {
       key={link.to}
       to={link.to}
       className={({ isActive }) =>
-        `${classes.link} ${isActive ? classes.activeLink : ''}`
+       `${classes.link} ${isActive ? classes.activeLink : ''}`
       }
       onClick={closeDrawer}
     >
